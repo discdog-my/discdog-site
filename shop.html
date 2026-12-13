@@ -145,7 +145,7 @@
         </ul>
       </div>
     </div>
-    <p class="legal">&copy; 2026 discdog.my &middot; Malaysia's disc dog community</p>
+    <p class="legal">&copy; 2026 discdog.my, Malaysia's disc dog community</p>
   </div>
 </footer>
 <script>
@@ -175,7 +175,7 @@
     }
     function go(n) {
       i = (n + imgs.length) % imgs.length;
-      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+      track.scrollTo({ left: i * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       mark();
     }
     c.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
