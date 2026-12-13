@@ -104,8 +104,8 @@ p { margin: 0 0 1em; }
 .center .btn-row, .btn-row.center { justify-content: center; }
 .btn-block { width: 100%; }
 
-.link-arrow { font-weight: 700; text-decoration: none; }
-.link-arrow:hover { text-decoration: underline; }
+.link-arrow { font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.link-arrow:hover { text-decoration-thickness: 2.5px; }
 
 /* Header */
 .site-header {
