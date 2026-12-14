@@ -167,8 +167,8 @@ p { margin: 0 0 1em; }
 @media (max-width: 860px) {
   .hero { padding: 32px 0 56px; }
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
-  .hero-media img { aspect-ratio: 4 / 3; }
-  .hero-media .tag { left: 12px; top: 12px; bottom: auto; }
+  .hero-media img { aspect-ratio: 1 / 1; }
+  .hero-media .tag { left: 12px; bottom: 12px; top: auto; }
 }
 
 /* Grids */
