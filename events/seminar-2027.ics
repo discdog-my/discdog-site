@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//discdog.my//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seminar-2027@discdog.my
+DTSTAMP:20261227T035244Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:discdog.my Seminar with a champion
+LOCATION:Klang Valley (venue shared on sign-up)
+DESCRIPTION:Two days of disc dog coaching with an international coach.\nhttps://www.discdog.my/events/seminar.html\nDM @discdog.my on Instagram to join.
+URL:https://www.discdog.my/events/seminar.html
+END:VEVENT
+END:VCALENDAR

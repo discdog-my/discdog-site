@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//discdog.my//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gathering-04@discdog.my
+DTSTAMP:20261227T035244Z
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+SUMMARY:discdog.my Gathering 04 - disc dog meetup
+LOCATION:Klang Valley (venue shared on sign-up)
+DESCRIPTION:All levels welcome. Venue and fee details are shared when you sign up.\nhttps://www.discdog.my/events/meetup.html\nDM @discdog.my on Instagram to join.
+URL:https://www.discdog.my/events/meetup.html
+END:VEVENT
+END:VCALENDAR
