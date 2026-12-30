@@ -332,11 +332,10 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 /* Event share row */
 .share-row { display: flex; flex-wrap: wrap; gap: 8px 10px; justify-content: center; align-items: center; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
 .dark .share-row { border-top-color: rgba(244, 238, 228, .15); }
-.share-label { flex-basis: 100%; text-align: center; font-size: .875rem; color: var(--ink-3); }
+.share-label { flex-basis: 100%; margin: 0 0 4px; text-align: center; font-size: .875rem; color: var(--ink-3); }
 .dark .share-label { color: var(--on-dark-2); }
 .btn-sm { padding: 9px 14px; font-size: .8125rem; border-width: 1.5px; }
 
-/* Past meetups: 3 across on wide screens */
+/* Past meetups: 3 across on wide screens, 1 on phones and tablets */
 .past-grid { grid-template-columns: 1fr; align-items: start; max-width: 540px; margin-inline: auto; }
-@media (min-width: 761px) { .past-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; } }
-@media (min-width: 1100px) { .past-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; } }
+@media (min-width: 1024px) { .past-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; } }
